@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Ketki Billing",
+  "short_name": "Ketki Billing",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f0e9",
+  "theme_color": "#171512",
+  "description": "Offline-first billing app for Ketki Fragrance",
+  "icons": [
+    {"src":"./icons/ketki-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icons/ketki-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}
